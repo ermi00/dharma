@@ -1,0 +1,58 @@
+@font-face {
+    font-family: "console";
+    src: url(./assets/console.woff2) format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "console", monospace;
+    background-color: rgba(12, 24, 17);
+    color: rgba(47, 157, 125);
+    padding: 20px;
+    animation: textflicker 0.01s infinite alternate;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.relog {
+    text-align: center;
+}
+
+.consola {
+    width: 60%;
+    height: auto;
+    justify-content: left;
+    margin-top: 20px;
+}
+
+input {
+    background-color: rgba(12, 24, 17);
+    color: rgba(47, 157, 125);
+    padding: 20px;
+    list-style: none;
+}
+
+button {
+    padding: 20px;
+    background-color: rgba(47, 157, 125);
+}
+
+#spanVisitas{
+    margin-top: 500px;
+}
+
+@keyframes textflicker {
+    from {
+        text-shadow: 1px 0 0 #00a32e, -2px 0 0 #005217;
+    }
+
+    to {
+        text-shadow: 2px 0.5px 2px #00a32e, -1px -0.5px 2px #005217;
+        ;
+    }
+}
